@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Tech: 4-Camera PoE Weighbridge Software &amp; 4G GSM Alerts | Pashupati Enterprises Budaun &amp; UP</title>
+  <meta name="description" content="Upgrade to fraud-proof Dharamkanta automation with Pashupati Enterprises: 4-Camera PoE Photo Weight Slips, AIT 7-inch Touch Terminal, 4G GSM Auto-SMS &amp; Voice Alerts, QR/Barcode Tickets &amp; Windows 11 Software in Budaun, Bareilly, Moradabad, Kasganj &amp; Western UP." />
+  <meta name="keywords" content="4 Camera Weighbridge Software UP, Weighbridge 4G GSM SMS Alert Budaun, AIT 7 inch Touch Terminal, Photo Weight Slip Dharamkanta Bareilly, Fraud Proof Weighbridge Moradabad, PoE Camera Weighbridge Automation, Pashupati Enterprises Smart Tech" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="4-Camera PoE &amp; 4G GSM Weighbridge Automation | Pashupati Enterprises" />
+  <meta property="og:description" content="Live 4-Camera photo slips, >1 Lakh bill memory AIT 7-inch Touch Terminal, 4G GSM instant owner SMS alerts &amp; QR/Barcode tickets across Budaun &amp; Western UP." />
+  <meta property="og:type" content="website" />
+
+  <!-- LOCAL SEO + SMART SOFTWARE SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "name": "Pashupati Enterprises",
+        "alternateName": "पशुपति इण्टरप्राइजेज",
+        "telephone": ["+91-9690352523", "+91-7007739699"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Budaun",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        },
+        "areaServed": [
+          "Budaun", "Ujhani", "Sahaswan", "Bisauli", "Dataganj", "Bareilly",
+          "Kasganj", "Moradabad", "Sambhal", "Chandausi", "Rampur", "Shahjahanpur", "Aligarh", "Etah"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Pashupati AIT Weighbridge 4-Camera & GSM Automation Suite",
+        "operatingSystem": "Windows 11, Windows 10, Windows 8, Windows 7",
+        "applicationCategory": "BusinessApplication",
+        "description": "Industrial weighbridge automation software supporting up to 4 PoE IP cameras on Gross/Tare/Net slips, Logo + Barcode/QR printing, Laser/DMP/POS/Thermal printers, Excel/CSV/PDF export, and 4G GSM SMS & Email alerts."
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+      background-color: #ffffff;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    .font-industrial {
+      font-family: 'Barlow Condensed', sans-serif;
+      letter-spacing: 0.02em;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    .led-glow {
+      text-shadow: 0 0 14px rgba(248, 113, 113, 0.85), 0 0 28px rgba(239, 68, 68, 0.45);
+    }
+    .cam-grid-bg {
+      background-image: linear-gradient(rgba(148, 163, 184, 0.09) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(148, 163, 184, 0.09) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    @keyframes flashSnap {
+      0% { opacity: 0.9; }
+      100% { opacity: 0; }
+    }
+    .snap-flash {
+      animation: flashSnap 0.45s ease-out forwards;
+    }
+    .modal-bg {
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="antialiased pb-16 lg:pb-0 selection:bg-blue-600/15 selection:text-blue-900">
+
+  <!-- TOP TRUST & LICENSE BAR -->
+  <div class="bg-[#0f172a] text-slate-200 text-[11px] sm:text-xs border-b border-slate-800">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 font-semibold text-amber-400">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          Under Weight &amp; Measurement • Lic. No. UP/181527119RD002
+        </span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline text-slate-300">Budaun, Bareilly, Moradabad &amp; Western UP</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919690352523" class="font-bold text-white hover:text-amber-400 transition">+91 96903 52523</a>
+        <span class="hidden sm:inline text-slate-600">/</span>
+        <a href="tel:+917007739699" class="hidden sm:inline font-bold text-white hover:text-amber-400 transition">+91 70077 39699</a>
+        <button id="langToggle" type="button" class="ml-1 rounded border border-amber-400/50 bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-bold text-amber-300 transition hover:bg-amber-400 hover:text-slate-950">
+          हिंदी
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY CORPORATE NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3">
+        <img src="data:image/jpeg;base64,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" alt="Pashupati Enterprises Budaun Logo" class="h-11 w-11 rounded-full border-2 border-amber-500 object-cover bg-black shadow-sm" />
+        <div>
+          <span class="block text-base sm:text-lg font-extrabold tracking-tight text-slate-950 leading-none" data-i18n="brandName">PASHUPATI ENTERPRISES</span>
+          <span class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-blue-700 mt-1" data-i18n="brandTag">1 mg to 150 Ton • Steel &amp; RCC Dharamkanta</span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-semibold text-slate-700 lg:flex">
+        <button type="button" data-nav-page="Home Page (Page 1 — Locked)" class="hover:text-blue-700 transition" data-i18n="navHome">Home</button>
+        <button type="button" data-nav-page="Products Catalog (Page 2 — Locked)" class="hover:text-blue-700 transition" data-i18n="navProducts">Products</button>
+        <a href="#top" class="text-blue-700 border-b-2 border-blue-700 pb-0.5" data-i18n="navSmart">Smart Tech</a>
+        <button type="button" data-nav-page="Site Installations (Page 4)" class="hover:text-blue-700 transition" data-i18n="navGallery">Installations</button>
+        <button type="button" data-nav-page="About & Contact (Page 5)" class="hover:text-blue-700 transition" data-i18n="navContact">About &amp; Contact</button>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="openEnquiryTop" type="button" class="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-blue-700 px-4 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-blue-800" data-i18n="btnEnquiry">
+          Send Enquiry
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Menu" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-800 lg:hidden">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
+      <div class="flex flex-col gap-2 text-sm font-semibold text-slate-800">
+        <button type="button" data-nav-page="Home Page (Page 1 — Locked)" class="mob-link rounded-lg px-3 py-2 text-left hover:bg-slate-50" data-i18n="navHome">Home</button>
+        <button type="button" data-nav-page="Products Catalog (Page 2 — Locked)" class="mob-link rounded-lg px-3 py-2 text-left hover:bg-slate-50" data-i18n="navProducts">Products</button>
+        <a href="#top" class="mob-link rounded-lg bg-blue-50 px-3 py-2 text-blue-700" data-i18n="navSmart">Smart Tech</a>
+        <button type="button" data-nav-page="Site Installations (Page 4)" class="mob-link rounded-lg px-3 py-2 text-left hover:bg-slate-50" data-i18n="navGallery">Installations</button>
+        <button type="button" data-nav-page="About & Contact (Page 5)" class="mob-link rounded-lg px-3 py-2 text-left hover:bg-slate-50" data-i18n="navContact">About &amp; Contact</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- 1. HERO + LIVE 4-CAMERA PoE & 4G GSM WEIGHMENT SIMULATOR  -->
+  <!-- ========================================================= -->
+  <section id="top" class="bg-[#0b1324] text-white border-b border-slate-800">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span data-i18n="stPill">Fraud-Proof Smart Automation • Page 3</span>
+        </div>
+        <h1 class="mt-4 font-industrial text-4xl font-extrabold uppercase tracking-tight sm:text-5xl lg:text-6xl leading-[1.03]" data-i18n="stTitle">
+          4-Camera <span class="text-amber-400">PoE Photo Slips</span> &amp; <span class="text-blue-400">4G GSM</span> Owner Alerts
+        </h1>
+        <p class="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="stDesc">
+          Stop manual slip manipulation and operator errors. Experience how Pashupati Enterprises' <strong>AIT 7" Touch Terminal</strong>, <strong>Windows 11 4-Camera PoE Suite</strong>, and <strong>4G GSM Modem</strong> lock every truck weighment with photo proof and instant owner SMS.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE LIVE SIMULATOR CONSOLE -->
+      <div class="mt-9 rounded-2xl border border-slate-700/90 bg-slate-900/90 p-4 sm:p-6 shadow-2xl">
+        <!-- Simulator Controls Bar -->
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between border-b border-slate-800 pb-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <div>
+              <label for="simLoad" class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">Select Industrial Load</label>
+              <select id="simLoad" class="rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-bold text-white focus:border-amber-400 focus:outline-none">
+                <option value="cement">18-Wheeler • Cement Clinker (41,220 kg Net)</option>
+                <option value="sugarcane">16-Wheeler • Sugarcane Bulk (34,420 kg Net)</option>
+                <option value="paddy">12-Wheeler • Rice / Paddy Grain (26,850 kg Net)</option>
+                <option value="stone">14-Wheeler • Stone Crusher Grit (38,910 kg Net)</option>
+              </select>
+            </div>
+            <div>
+              <label for="simPlate" class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">UP Vehicle Number</label>
+              <input id="simPlate" type="text" value="UP-24-AT-7708" maxlength="14" class="w-36 rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 font-mono-tech text-xs font-bold uppercase text-amber-300 focus:border-amber-400 focus:outline-none" />
+            </div>
+          </div>
+          <button id="simulateBtn" type="button" class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-6 py-3 text-xs sm:text-sm font-extrabold text-slate-950 shadow-lg shadow-amber-500/25 transition hover:bg-amber-400 active:scale-[0.98]">
+            <span>🚛</span> Simulate Truck Weighment
+          </button>
+        </div>
+
+        <!-- 3-Column Live Telemetry Grid -->
+        <div class="mt-5 grid gap-5 lg:grid-cols-12">
+          <!-- COL 1: 4-CAMERA PoE FEED + 4" JUMBO DISPLAY -->
+          <div class="lg:col-span-5 space-y-4">
+            <!-- 4" Red Jumbo LED Display -->
+            <div class="rounded-xl border border-slate-700 bg-black p-4">
+              <div class="flex items-center justify-between text-[10px] font-mono-tech text-slate-400">
+                <span>4" RED JUMBO DRIVER DISPLAY (RS485)</span>
+                <span id="simStatus" class="text-emerald-400 font-bold">● STABLE</span>
+              </div>
+              <div class="mt-2 flex items-baseline justify-between">
+                <span id="jumboReadout" class="font-mono-tech text-4xl sm:text-5xl font-bold tracking-widest text-red-500 led-glow">56,420</span>
+                <span class="font-mono-tech text-sm font-bold text-red-400">KG</span>
+              </div>
+            </div>
+
+            <!-- 4-Camera PoE Matrix -->
+            <div class="rounded-xl border border-slate-700 bg-slate-950 p-3.5">
+              <div class="flex items-center justify-between text-[10px] font-mono-tech text-slate-400 mb-2.5">
+                <span class="font-bold text-blue-400">4-CHANNEL PoE IP CAMERA MATRIX</span>
+                <span id="camTimestamp" class="text-amber-300">LIVE • 1080P</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5" id="camGrid">
+                <div class="cam-box relative overflow-hidden rounded-lg border border-slate-800 bg-slate-900 cam-grid-bg p-3 h-24 flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-[9px] font-mono-tech">
+                    <span class="text-emerald-400 font-bold">CAM 1 • FRONT</span>
+                    <span class="h-1.5 w-1.5 rounded-full bg-red-500"></span>
+                  </div>
+                  <div class="text-[11px] font-mono-tech font-bold text-white" id="cam1Plate">UP-24-AT-7708</div>
+                  <div class="text-[9px] text-slate-400">Number Plate &amp; Cabin</div>
+                  <div class="cam-flash pointer-events-none absolute inset-0 bg-white opacity-0"></div>
+                </div>
+                <div class="cam-box relative overflow-hidden rounded-lg border border-slate-800 bg-slate-900 cam-grid-bg p-3 h-24 flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-[9px] font-mono-tech">
+                    <span class="text-emerald-400 font-bold">CAM 2 • TOP BED</span>
+                    <span class="h-1.5 w-1.5 rounded-full bg-red-500"></span>
+                  </div>
+                  <div class="text-[11px] font-mono-tech font-bold text-amber-300" id="cam2Mat">CEMENT CLINKER</div>
+                  <div class="text-[9px] text-slate-400">Material Load Proof</div>
+                  <div class="cam-flash pointer-events-none absolute inset-0 bg-white opacity-0"></div>
+                </div>
+                <div class="cam-box relative overflow-hidden rounded-lg border border-slate-800 bg-slate-900 cam-grid-bg p-3 h-24 flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-[9px] font-mono-tech">
+                    <span class="text-emerald-400 font-bold">CAM 3 • REAR</span>
+                    <span class="h-1.5 w-1.5 rounded-full bg-red-500"></span>
+                  </div>
+                  <div class="text-[11px] font-mono-tech font-bold text-blue-300">ALL WHEELS ON DECK</div>
+                  <div class="text-[9px] text-slate-400">Zero Off-Deck Fraud</div>
+                  <div class="cam-flash pointer-events-none absolute inset-0 bg-white opacity-0"></div>
+                </div>
+                <div class="cam-box relative overflow-hidden rounded-lg border border-slate-800 bg-slate-900 cam-grid-bg p-3 h-24 flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-[9px] font-mono-tech">
+                    <span class="text-emerald-400 font-bold">CAM 4 • SIDE</span>
+                    <span class="h-1.5 w-1.5 rounded-full bg-red-500"></span>
+                  </div>
+                  <div class="text-[11px] font-mono-tech font-bold text-white" id="cam4Axle">18-WHEELER</div>
+                  <div class="text-[9px] text-slate-400">Full Chassis Alignment</div>
+                  <div class="cam-flash pointer-events-none absolute inset-0 bg-white opacity-0"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- COL 2: LIVE PHOTO WEIGHT TICKET PREVIEW (LOGO + QR) -->
+          <div class="lg:col-span-4">
+            <div class="h-full rounded-xl bg-white text-slate-900 p-4 shadow-lg border border-slate-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between border-b-2 border-slate-900 pb-2.5">
+                  <div class="flex items-center gap-2">
+                    <img src="data:image/jpeg;base64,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" alt="PE" class="h-8 w-8 rounded-full border border-amber-500 object-cover bg-black" />
+                    <div>
+                      <div class="text-xs font-extrabold leading-none">PASHUPATI DHARAMKANTA</div>
+                      <div class="text-[9px] text-slate-500 mt-0.5">Budaun, UP • Lic. UP/181527119RD002</div>
+                    </div>
+                  </div>
+                  <span class="rounded bg-blue-100 px-1.5 py-0.5 font-mono-tech text-[9px] font-bold text-blue-800">4-CAM OK</span>
+                </div>
+
+                <div class="mt-3 grid grid-cols-2 gap-y-1.5 text-[11px] font-mono-tech">
+                  <span class="text-slate-500">RST SLIP NO:</span><span id="slipRst" class="font-bold text-right">#1045</span>
+                  <span class="text-slate-500">VEHICLE NO:</span><span id="slipPlate" class="font-bold text-right text-blue-700">UP-24-AT-7708</span>
+                  <span class="text-slate-500">MATERIAL:</span><span id="slipMat" class="font-bold text-right">CEMENT CLINKER</span>
+                  <span class="text-slate-500">GROSS WT:</span><span id="slipGross" class="font-bold text-right">56,420 KG</span>
+                  <span class="text-slate-500">TARE WT:</span><span id="slipTare" class="font-bold text-right">15,200 KG</span>
+                </div>
+
+                <div class="mt-3 rounded-lg bg-slate-900 px-3 py-2 text-white flex items-center justify-between font-mono-tech">
+                  <span class="text-[10px] text-amber-400 font-bold">VERIFIED NET WT</span>
+                  <span id="slipNet" class="text-base font-extrabold text-white">41,220 KG</span>
+                </div>
+              </div>
+
+              <!-- QR Verification Block -->
+              <div class="mt-4 pt-3 border-t border-dashed border-slate-300 flex items-center justify-between">
+                <div class="text-[10px] text-slate-600 leading-snug">
+                  <div class="font-bold text-slate-900">QR + Barcode Verified</div>
+                  <div>Laser / DMP / POS / Thermal</div>
+                  <div class="text-[9px] text-emerald-700 font-semibold">Auto Excel / PDF / Email Logged</div>
+                </div>
+                <!-- Crisp SVG QR pattern -->
+                <svg class="h-12 w-12 shrink-0 text-slate-900" viewBox="0 0 24 24" fill="currentColor" aria-label="QR Code">
+                  <path d="M3 3h7v7H3V3zm2 2v3h3V5H5zm9-2h7v7h-7V3zm2 2v3h3V5h-3zM3 14h7v7H3v-7zm2 2v3h3v-3H5zm9 0h2v2h-2v-2zm3 0h4v2h-4v-2zm-3 3h3v2h-3v-2zm4 0h3v2h-3v-2zm-4-7h2v2h-2v-2zm3 0h2v2h-2v-2zm2 2h2v2h-2v-2z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- COL 3: OWNER MOBILE 4G GSM SMS ALERT FEED -->
+          <div class="lg:col-span-3">
+            <div class="h-full rounded-2xl border-2 border-slate-700 bg-[#0f172a] p-4 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+                  <span class="text-[11px] font-bold text-slate-200">Owner Mobile • 4G GSM</span>
+                  <span class="rounded bg-emerald-500/20 px-1.5 py-0.5 font-mono-tech text-[9px] font-bold text-emerald-400">AUTO SMS ON</span>
+                </div>
+                <div id="smsFeed" class="mt-3 space-y-2.5 max-h-64 overflow-y-auto pr-0.5">
+                  <div class="rounded-xl border border-slate-700/80 bg-slate-800/80 p-3 text-[11px]">
+                    <div class="flex items-center justify-between text-[9px] font-mono-tech text-emerald-400 font-bold">
+                      <span>PE-WEIGHBRIDGE SMS</span>
+                      <span>Just now</span>
+                    </div>
+                    <p class="mt-1 text-slate-200 leading-relaxed">
+                      RST #1045 • <strong>UP-24-AT-7708</strong> (CEMENT CLINKER)<br/>
+                      Verified Net Wt: <strong class="text-amber-400">41,220 KG</strong> • 4-Cam Photo Saved.
+                    </p>
+                  </div>
+                  <div class="rounded-xl border border-slate-800 bg-slate-900/80 p-3 text-[11px] opacity-80">
+                    <div class="flex items-center justify-between text-[9px] font-mono-tech text-emerald-400 font-bold">
+                      <span>PE-WEIGHBRIDGE SMS</span>
+                      <span>12m ago</span>
+                    </div>
+                    <p class="mt-1 text-slate-300 leading-relaxed">
+                      RST #1044 • <strong>UP-25-CT-5519</strong> (SUGARCANE)<br/>
+                      Verified Net Wt: <strong class="text-amber-400">34,420 KG</strong> • 4-Cam Photo Saved.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3 pt-2.5 border-t border-slate-800 text-[10px] text-slate-400">
+                Supports 4G/3G/2G SIM • Auto SMS to Owner + Party + Optional Voice Call.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 2. INTERACTIVE 5-LAYER HARDWARE & SOFTWARE ARCHITECTURE   -->
+  <!-- ========================================================= -->
+  <section id="architecture" class="py-14 sm:py-18 bg-white border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-700" data-i18n="archEyebrow">End-to-End Engineering</span>
+        <h2 class="mt-2 font-industrial text-3xl font-extrabold uppercase text-slate-950 sm:text-4xl" data-i18n="archTitle">
+          5-Layer Smart Hardware &amp; Software Architecture
+        </h2>
+        <p class="mt-2 text-sm text-slate-600" data-i18n="archDesc">
+          Click any layer below to inspect how data flows safely from the steel/RCC deck all the way to the owner's smartphone and accounting software.
+        </p>
+      </div>
+
+      <div class="mt-8 grid gap-6 lg:grid-cols-12 items-start">
+        <!-- Layer Buttons -->
+        <div class="lg:col-span-5 space-y-2.5" id="layerBtns">
+          <button type="button" data-layer="0" class="layer-btn w-full text-left rounded-xl border-2 border-blue-700 bg-blue-50 p-4 transition">
+            <div class="font-mono-tech text-[10px] font-bold uppercase text-blue-700">LAYER 01 • DECK SENSING</div>
+            <div class="mt-0.5 text-sm font-extrabold text-slate-950">30T/40T Digital Load Cells + Anti-Rat SS Cable</div>
+          </button>
+          <button type="button" data-layer="1" class="layer-btn w-full text-left rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-400 transition">
+            <div class="font-mono-tech text-[10px] font-bold uppercase text-slate-500">LAYER 02 • SIGNAL &amp; PROTECTION</div>
+            <div class="mt-0.5 text-sm font-extrabold text-slate-950">Surge &amp; Lightning Protected Junction Box (JB-8/10)</div>
+          </button>
+          <button type="button" data-layer="2" class="layer-btn w-full text-left rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-400 transition">
+            <div class="font-mono-tech text-[10px] font-bold uppercase text-slate-500">LAYER 03 • CABIN INTELLIGENCE</div>
+            <div class="mt-0.5 text-sm font-extrabold text-slate-950">AIT 7" Touch Terminal (&gt;1 Lakh Bill Memory)</div>
+          </button>
+          <button type="button" data-layer="3" class="layer-btn w-full text-left rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-400 transition">
+            <div class="font-mono-tech text-[10px] font-bold uppercase text-slate-500">LAYER 04 • VISUAL PROOF</div>
+            <div class="mt-0.5 text-sm font-extrabold text-slate-950">Windows 11 Software + 4 PoE IP Cameras</div>
+          </button>
+          <button type="button" data-layer="4" class="layer-btn w-full text-left rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-400 transition">
+            <div class="font-mono-tech text-[10px] font-bold uppercase text-slate-500">LAYER 05 • REMOTE CONTROL</div>
+            <div class="mt-0.5 text-sm font-extrabold text-slate-950">4G GSM Auto-SMS, Voice Call &amp; Email Reports</div>
+          </button>
+        </div>
+
+        <!-- Layer Detail Panel -->
+        <div class="lg:col-span-7 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 shadow-sm">
+          <span id="layerTag" class="inline-block rounded-full bg-blue-700 px-3 py-1 font-mono-tech text-[10px] font-bold uppercase text-white">LAYER 01 • DECK SENSING</span>
+          <h3 id="layerHeading" class="mt-3 text-xl sm:text-2xl font-extrabold text-slate-950">30T / 40T Digital Load Cells + Anti-Rat SS Cable</h3>
+          <p id="layerBody" class="mt-3 text-sm text-slate-600 leading-relaxed"></p>
+          <div id="layerPoints" class="mt-5 grid gap-3 sm:grid-cols-2"></div>
+          <div class="mt-6 pt-5 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+            <span class="text-xs font-semibold text-slate-600">Available for new weighbridges &amp; old kanta upgrades in UP.</span>
+            <button id="openEnquiryLayer" type="button" class="rounded-lg bg-[#0f172a] px-4 py-2.5 text-xs font-bold text-amber-400 hover:bg-blue-700 hover:text-white transition">
+              Upgrade Your Kanta →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 3. PRINTER & SLIP COMPATIBILITY + ANTI-FRAUD BENEFITS     -->
+  <!-- ========================================================= -->
+  <section class="py-14 sm:py-18 bg-slate-50 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-12">
+        <!-- Printer Mode Switcher -->
+        <div class="lg:col-span-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Flexible Cabin Printing</span>
+          <h3 class="mt-1.5 font-industrial text-2xl sm:text-3xl font-extrabold uppercase text-slate-950">
+            Supports Laser, Thermal POS &amp; DMP Printers
+          </h3>
+          <div class="mt-4 flex flex-wrap gap-2" id="printerTabs">
+            <button type="button" data-pr="laser" class="pr-tab rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-bold text-white">A4 Laser (4-Cam Photo)</button>
+            <button type="button" data-pr="thermal" class="pr-tab rounded-lg bg-slate-100 px-3.5 py-2 text-xs font-bold text-slate-700 hover:bg-slate-200">80mm Thermal POS</button>
+            <button type="button" data-pr="dmp" class="pr-tab rounded-lg bg-slate-100 px-3.5 py-2 text-xs font-bold text-slate-700 hover:bg-slate-200">Dot Matrix (DMP)</button>
+          </div>
+          <div id="printerDesc" class="mt-5 rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs sm:text-sm text-slate-700 leading-relaxed"></div>
+        </div>
+
+        <!-- Why Upgrade Card -->
+        <div class="lg:col-span-6 rounded-2xl border border-slate-200 bg-[#0f172a] text-white p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="font-mono-tech text-[11px] font-bold uppercase tracking-widest text-amber-400">RETROFIT READY IN BUDAUN &amp; UP</span>
+            <h3 class="mt-2 font-industrial text-2xl sm:text-3xl font-extrabold uppercase">
+              Upgrade Your Existing Dharamkanta Without Breaking the Deck
+            </h3>
+            <ul class="mt-4 space-y-2.5 text-xs sm:text-sm text-slate-300">
+              <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span>Add 4 PoE IP Cameras &amp; AIT Windows Software to any running steel or RCC weighbridge.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span>Replace old analog indicators with <strong>AIT 7" Touch</strong> or <strong>S2IT Dual Terminal</strong>.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span>Add 4G GSM Modem for instant SMS alerts on owner &amp; party mobiles.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span>Install 2" Wi-Fi Multi-Colour or 4" Red Jumbo outdoor driver display.</span></li>
+            </ul>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="https://wa.me/919690352523?text=Namaste%20Pashupati%20Enterprises%2C%20I%20want%20to%20upgrade%20my%20weighbridge%20with%204-Camera%20PoE%20%26%204G%20GSM%20Alerts." target="_blank" rel="noopener noreferrer" class="rounded-lg bg-emerald-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-emerald-700 transition">
+              WhatsApp for Upgrade Consultation →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <section class="bg-[#0f172a] text-white py-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs text-slate-400">
+      <div class="flex items-center gap-3">
+        <img src="data:image/jpeg;base64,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" alt="PE Logo" class="h-9 w-9 rounded-full border border-amber-500 object-cover bg-black" />
+        <div>
+          <div class="font-bold text-white">Pashupati Enterprises (पशुपति इण्टरप्राइजेज)</div>
+          <div class="text-[11px] text-amber-400/90">Under Weight &amp; Measurement • Lic. No. UP/181527119RD002</div>
+        </div>
+      </div>
+      <div class="text-[11px] text-slate-400">
+        Budaun, Bareilly, Moradabad, Kasganj &amp; Western UP • +91 96903 52523 / +91 70077 39699
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE STICKY BAR -->
+  <div class="fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 border-t border-slate-200 bg-white shadow-lg lg:hidden">
+    <a href="tel:+919690352523" class="flex items-center justify-center gap-2 py-3 text-xs font-bold text-slate-900 border-r border-slate-200">
+      <span>📞</span> Call Budaun Office
+    </a>
+    <a href="https://wa.me/919690352523?text=Namaste%20Pashupati%20Enterprises%2C%20I%20want%20details%20about%204-Camera%20PoE%20%26%204G%20GSM%20Automation." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-emerald-600 py-3 text-xs font-bold text-white">
+      <span>💬</span> WhatsApp Enquiry
+    </a>
+  </div>
+
+  <!-- ENQUIRY MODAL -->
+  <div id="enquiryModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-bg">
+    <div class="w-full max-w-md overflow-hidden rounded-2xl bg-white shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between bg-[#0f172a] px-5 py-4 text-white">
+        <div>
+          <span class="font-mono-tech text-[10px] font-bold uppercase tracking-widest text-amber-400">SMART AUTOMATION ENQUIRY</span>
+          <h3 class="text-base font-extrabold mt-0.5">Pashupati Enterprises — Budaun</h3>
+        </div>
+        <button id="closeEnquiryModal" type="button" class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-300 hover:text-white">✕</button>
+      </div>
+      <form id="enquiryForm" class="p-5 space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Your Name / Mill Name *</label>
+          <input id="enqName" type="text" required placeholder="e.g. Amit Verma — Sugar/Rice Mill" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:border-blue-600 focus:outline-none" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">City / District *</label>
+            <input id="enqCity" type="text" required placeholder="Budaun / Bareilly" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:border-blue-600 focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Upgrade Needed</label>
+            <select id="enqModel" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold focus:border-blue-600 focus:outline-none">
+              <option>4-Camera PoE Photo Slip Software</option>
+              <option>AIT 7" Touch Terminal</option>
+              <option>4G GSM Auto-SMS Modem</option>
+              <option>4" Red Jumbo / Wi-Fi Display</option>
+              <option>Full New Smart Weighbridge</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="w-full rounded-lg bg-emerald-600 py-3 text-xs font-bold text-white shadow-sm transition hover:bg-emerald-700">
+          Send Details via WhatsApp →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- PAGE TOAST -->
+  <div id="pageToast" class="fixed bottom-20 lg:bottom-6 right-4 z-50 hidden max-w-xs rounded-xl bg-[#0f172a] border border-amber-400/50 px-4 py-3 text-xs text-white shadow-2xl">
+    <div class="font-bold text-amber-400" id="toastTitle">Page Preview Mode</div>
+    <div class="mt-0.5 text-slate-300">Currently previewing Page 3 (Smart Tech). All 5 pages will link seamlessly in your final GitHub Pages build.</div>
+  </div>
+
+  <script>
+    // =========================================================
+    // LIVE 4-CAMERA & 4G GSM SIMULATOR
+    // =========================================================
+    const LOADS = {
+      cement: { axle: '18-WHEELER', mat: 'CEMENT CLINKER', gross: 56420, tare: 15200, net: 41220 },
+      sugarcane: { axle: '16-WHEELER', mat: 'SUGARCANE BULK', gross: 48620, tare: 14200, net: 34420 },
+      paddy: { axle: '12-WHEELER', mat: 'PADDY / RICE', gross: 38950, tare: 12100, net: 26850 },
+      stone: { axle: '14-WHEELER', mat: 'STONE CRUSHER GRIT', gross: 52710, tare: 13800, net: 38910 }
+    };
+
+    let rstCounter = 1045;
+    let animTimer = null;
+
+    function fmtNum(n) {
+      return n.toLocaleString('en-IN');
+    }
+
+    document.getElementById('simulateBtn').addEventListener('click', () => {
+      const loadKey = document.getElementById('simLoad').value;
+      const plate = (document.getElementById('simPlate').value.trim() || 'UP-24-AT-7708').toUpperCase();
+      const base = LOADS[loadKey];
+      // Small realistic weight variation (+/- 180 kg)
+      const jitter = Math.floor(Math.random() * 19 - 9) * 10;
+      const gross = base.gross + jitter;
+      const tare = base.tare;
+      const net = gross - tare;
+      rstCounter += 1;
+
+      const readout = document.getElementById('jumboReadout');
+      const status = document.getElementById('simStatus');
+      status.textContent = '● WEIGHING...';
+      status.className = 'text-amber-400 font-bold';
+
+      clearInterval(animTimer);
+      let current = 0;
+      const step = Math.ceil(gross / 14);
+      animTimer = setInterval(() => {
+        current += step;
+        if (current >= gross) {
+          current = gross;
+          clearInterval(animTimer);
+          status.textContent = '● STABLE • CAPTURED';
+          status.className = 'text-emerald-400 font-bold';
+
+          // Flash all 4 PoE cameras
+          document.querySelectorAll('.cam-flash').forEach(fl => {
+            fl.classList.remove('snap-flash');
+            void fl.offsetWidth;
+            fl.classList.add('snap-flash');
+          });
+
+          const nowStr = new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+          document.getElementById('camTimestamp').textContent = `CAPTURED • ${nowStr}`;
+          document.getElementById('cam1Plate').textContent = plate;
+          document.getElementById('cam2Mat').textContent = base.mat;
+          document.getElementById('cam4Axle').textContent = base.axle;
+
+          // Update Ticket
+          document.getElementById('slipRst').textContent = `#${rstCounter}`;
+          document.getElementById('slipPlate').textContent = plate;
+          document.getElementById('slipMat').textContent = base.mat;
+          document.getElementById('slipGross').textContent = `${fmtNum(gross)} KG`;
+          document.getElementById('slipTare').textContent = `${fmtNum(tare)} KG`;
+          document.getElementById('slipNet').textContent = `${fmtNum(net)} KG`;
+
+          // Prepend Owner Mobile 4G SMS
+          const feed = document.getElementById('smsFeed');
+          const item = document.createElement('div');
+          item.className = 'rounded-xl border border-amber-400/60 bg-slate-800 p-3 text-[11px]';
+          item.innerHTML = `
+            <div class="flex items-center justify-between text-[9px] font-mono-tech text-emerald-400 font-bold">
+              <span>PE-WEIGHBRIDGE SMS</span>
+              <span>${nowStr}</span>
+            </div>
+            <p class="mt-1 text-slate-100 leading-relaxed">
+              RST #${rstCounter} • <strong>${plate}</strong> (${base.mat})<br/>
+              Verified Net Wt: <strong class="text-amber-400">${fmtNum(net)} KG</strong> • 4-Cam Photo Saved.
+            </p>
+          `;
+          feed.prepend(item);
+          while (feed.children.length > 4) feed.removeChild(feed.lastChild);
+        }
+        readout.textContent = fmtNum(current);
+      }, 35);
+    });
+
+    // =========================================================
+    // 5-LAYER ARCHITECTURE EXPLORER
+    // =========================================================
+    const LAYERS = [
+      {
+        tag: 'LAYER 01 • DECK SENSING',
+        heading: '30T / 40T Digital Load Cells + Anti-Rat SS Cable',
+        body: 'High-precision Compression and Ball-Type digital load cells sit under each deck pillar, converting multi-axle truck loads into tamper-resistant digital signals.',
+        points: [
+          ['Capacities', '30T Analog, 30T & 40T Digital (5T for Platform)'],
+          ['Cable Guard', '16m Heavy Cable + Anti-Rat SS Braided Option'],
+          ['Protocols', 'Zemic & Customized Digital Communication'],
+          ['Durability', 'IP68 Sealed Against Dust, Water & Heavy Vibration']
+        ]
+      },
+      {
+        tag: 'LAYER 02 • SIGNAL & PROTECTION',
+        heading: 'Surge & Lightning Protected Junction Box (JB-4 to JB-10)',
+        body: 'Combines load cell signals inside a moisture-sealed enclosure equipped with multi-stage surge and lightning protection — vital for open UP highway sites during monsoon.',
+        points: [
+          ['Models', 'Analog JB-4 / JB-8 & Digital JB-8 / JB-10'],
+          ['Wiring', '4-Wire & 6-Wire Shield Compatible'],
+          ['Connectors', 'Corrosion-Resistant Industrial Terminals'],
+          ['Safety', 'High-Voltage Spike, Surge & Lightning Arrest']
+        ]
+      },
+      {
+        tag: 'LAYER 03 • CABIN INTELLIGENCE',
+        heading: 'AIT 7" True Colour Touch Terminal (>1 Lakh Bill Memory)',
+        body: 'Runs seamlessly even without a desktop computer. Features a 7-inch capacitive touchscreen, massive internal memory, and direct printer/pendrive connectivity.',
+        points: [
+          ['Display', '7" True Colour Capacitive Touchscreen'],
+          ['Storage', '>1 Lakh Weighment Bills Onboard Memory'],
+          ['Ports', 'USB Keyboard, Pendrive Export & Isolated Printer'],
+          ['Direct Email', 'Auto-Email Reports via Connected GSM Modem']
+        ]
+      },
+      {
+        tag: 'LAYER 04 • VISUAL PROOF',
+        heading: 'Windows 11 Weighbridge Software + 4 PoE IP Cameras',
+        body: 'Instantly snaps photos from up to 4 PoE IP cameras on both Gross and Tare weighments, embedding vehicle photos, company logo, and QR/Barcode straight onto the ticket.',
+        points: [
+          ['OS Support', 'Windows 11, 10, 8 & 7 Ready'],
+          ['Cameras', 'Up to 4 PoE IP Cameras (Front, Rear, Top, Side)'],
+          ['Ticket Security', 'Company Logo + Scannable Barcode / QR Code'],
+          ['Exports', 'One-Click Excel, CSV & PDF Shift Reports']
+        ]
+      },
+      {
+        tag: 'LAYER 05 • REMOTE CONTROL',
+        heading: '4G GSM Auto-SMS, Voice Call & Email Owner Alerts',
+        body: 'Gives mill owners complete peace of mind from anywhere. Every completed slip triggers an automated SMS to the owner and party, with optional voice call notification.',
+        points: [
+          ['Network', '4G / 3G / 2G Industrial GSM Modem'],
+          ['Instant SMS', 'Auto-SMS to Owner & Party on Every Slip'],
+          ['Voice Alerts', 'Optional Automated Voice Call Reporting'],
+          ['Zero Leakage', 'Matches Cabin Records Against Owner Phone Log']
+        ]
+      }
+    ];
+
+    function renderLayer(idx) {
+      const l = LAYERS[idx];
+      document.getElementById('layerTag').textContent = l.tag;
+      document.getElementById('layerHeading').textContent = l.heading;
+      document.getElementById('layerBody').textContent = l.body;
+      document.getElementById('layerPoints').innerHTML = l.points.map(([k, v]) => `
+        <div class="rounded-xl border border-slate-200 bg-white p-3.5">
+          <div class="text-[10px] font-bold uppercase tracking-wider text-blue-700">${k}</div>
+          <div class="mt-0.5 text-xs font-bold text-slate-900">${v}</div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.layer-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.layer);
+        document.querySelectorAll('.layer-btn').forEach((b, i) => {
+          b.className = i === idx
+            ? 'layer-btn w-full text-left rounded-xl border-2 border-blue-700 bg-blue-50 p-4 transition'
+            : 'layer-btn w-full text-left rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-400 transition';
+        });
+        renderLayer(idx);
+      });
+    });
+
+    // =========================================================
+    // PRINTER TABS
+    // =========================================================
+    const PRINTERS = {
+      laser: '<strong>A4 / A5 Laser Photo Slip:</strong> Prints crisp high-resolution vehicle photos from all 4 PoE IP cameras alongside Gross, Tare, Net weight, Company Logo, and QR/Barcode — ideal for mills, factories, and legal audit trails.',
+      thermal: '<strong>80mm Thermal POS Slip:</strong> Ultra-fast 2-second ticket printing with zero ink cartridges required. Supports scannable QR/Barcode and custom header logo for high-traffic highway Dharamkanta.',
+      dmp: '<strong>Dot Matrix (DMP) Multi-Copy:</strong> Supports pre-printed carbonless multi-copy stationery (Original + Gate Pass + Accounts Copy) directly from both PC software and standalone SIT / AIT terminals.'
+    };
+    const prDesc = document.getElementById('printerDesc');
+    function renderPrinter(k) { prDesc.innerHTML = PRINTERS[k]; }
+    document.querySelectorAll('.pr-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.pr;
+        document.querySelectorAll('.pr-tab').forEach(b => {
+          b.className = b.dataset.pr === k
+            ? 'pr-tab rounded-lg bg-blue-700 px-3.5 py-2 text-xs font-bold text-white'
+            : 'pr-tab rounded-lg bg-slate-100 px-3.5 py-2 text-xs font-bold text-slate-700 hover:bg-slate-200';
+        });
+        renderPrinter(k);
+      });
+    });
+
+    // =========================================================
+    // MODALS, MOBILE MENU, TOAST & HINDI TOGGLE
+    // =========================================================
+    const enquiryModal = document.getElementById('enquiryModal');
+    const openEnq = () => { enquiryModal.classList.remove('hidden'); enquiryModal.classList.add('flex'); };
+    document.getElementById('openEnquiryTop').addEventListener('click', openEnq);
+    document.getElementById('openEnquiryLayer').addEventListener('click', openEnq);
+    document.getElementById('closeEnquiryModal').addEventListener('click', () => { enquiryModal.classList.add('hidden'); enquiryModal.classList.remove('flex'); });
+    enquiryModal.addEventListener('click', e => { if (e.target === enquiryModal) { enquiryModal.classList.add('hidden'); enquiryModal.classList.remove('flex'); } });
+    document.getElementById('enquiryForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('enqName').value.trim();
+      const city = document.getElementById('enqCity').value.trim();
+      const model = document.getElementById('enqModel').value;
+      const text = encodeURIComponent(`Namaste Pashupati Enterprises!\nName: ${name}\nCity: ${city}\nSmart Tech Requirement: ${model}`);
+      window.open(`https://wa.me/919690352523?text=${text}`, '_blank', 'noopener,noreferrer');
+      enquiryModal.classList.add('hidden'); enquiryModal.classList.remove('flex');
+    });
+
+    const mobileMenu = document.getElementById('mobileMenu');
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    let toastTimer = null;
+    const pageToast = document.getElementById('pageToast');
+    document.querySelectorAll('[data-nav-page]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        document.getElementById('toastTitle').textContent = btn.dataset.navPage;
+        pageToast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => pageToast.classList.add('hidden'), 3200);
+      });
+    });
+
+    const I18N = {
+      en: {
+        brandName: 'PASHUPATI ENTERPRISES',
+        brandTag: '1 mg to 150 Ton • Steel & RCC Dharamkanta',
+        navHome: 'Home', navProducts: 'Products', navSmart: 'Smart Tech', navGallery: 'Installations', navContact: 'About & Contact',
+        btnEnquiry: 'Send Enquiry',
+        stPill: 'Fraud-Proof Smart Automation • Page 3',
+        stTitle: '4-Camera <span class="text-amber-400">PoE Photo Slips</span> &amp; <span class="text-blue-400">4G GSM</span> Owner Alerts',
+        stDesc: 'Stop manual slip manipulation and operator errors. Experience how Pashupati Enterprises\' <strong>AIT 7" Touch Terminal</strong>, <strong>Windows 11 4-Camera PoE Suite</strong>, and <strong>4G GSM Modem</strong> lock every truck weighment with photo proof and instant owner SMS.',
+        archEyebrow: 'End-to-End Engineering',
+        archTitle: '5-Layer Smart Hardware &amp; Software Architecture',
+        archDesc: 'Click any layer below to inspect how data flows safely from the steel/RCC deck all the way to the owner\'s smartphone and accounting software.'
+      },
+      hi: {
+        brandName: 'पशुपति इण्टरप्राइजेज',
+        brandTag: '1 मिली. से 150 टन • लोहा और RCC धर्मकांटा',
+        navHome: 'होम', navProducts: 'प्रोडक्ट्स', navSmart: 'स्मार्ट टेक', navGallery: 'इंस्टॉलेशन', navContact: 'संपर्क करें',
+        btnEnquiry: 'पूछताछ भेजें',
+        stPill: 'फ्रॉड-प्रूफ स्मार्ट ऑटोमेशन • पेज 3',
+        stTitle: '4-कैमरा <span class="text-amber-400">PoE फोटो स्लिप</span> और <span class="text-blue-400">4G GSM</span> ओनर अलर्ट',
+        stDesc: 'धर्मकांटा पर मैनुअल गड़बड़ी और ऑपरेटर की गलती को पूरी तरह रोकें। नीचे लाइव सिम्युलेटर में देखें कि कैसे <strong>AIT 7" टच टर्मिनल</strong>, <strong>4 PoE कैमरे</strong> और <strong>4G GSM मोडेम</strong> हर तौल का फोटो प्रूफ और तुरंत SMS भेजते हैं।',
+        archEyebrow: 'एंड-टू-एंड इंजीनियरिंग',
+        archTitle: '5-लेयर स्मार्ट हार्डवेयर और सॉफ्टवेयर आर्किटेक्चर',
+        archDesc: 'नीचे किसी भी लेयर पर क्लिक करके देखें कि लोड सेल से लेकर मालिक के मोबाइल तक डेटा कैसे सुरक्षित पहुँचता है।'
+      }
+    };
+    let lang = 'en';
+    const langBtn = document.getElementById('langToggle');
+    langBtn.addEventListener('click', () => {
+      lang = lang === 'en' ? 'hi' : 'en';
+      langBtn.textContent = lang === 'en' ? 'हिंदी' : 'EN';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        if (I18N[lang][el.dataset.i18n]) el.innerHTML = I18N[lang][el.dataset.i18n];
+      });
+    });
+
+    // Init
+    renderLayer(0);
+    renderPrinter('laser');
+  </script>
+</body>
+</html>
