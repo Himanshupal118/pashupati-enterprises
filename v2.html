@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pashupati Enterprises | Industrial Weighbridges &amp; Model QSD Load Cells</title>
+  <meta name="description" content="Govt. of UP approved manufacturer of 30T–200T Electronic Weighbridges &amp; self-manufactured Model QSD 30T Digital Load Cells. Budaun, UP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B1F3A; --navy-2: #13325C; --blue: #1D4ED8; --blue-soft: #EFF6FF;
+      --gold: #C59B27; --gold-soft: #FEF9E7; --bg: #FFFFFF; --surface: #F4F6FA;
+      --border: #DCE3EE; --text: #0F172A; --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; color: var(--text); background: var(--bg); line-height: 1.65; overflow-x: hidden; }
+    h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif; color: var(--navy); line-height: 1.2; }
+    body.lang-hi { line-height: 1.82; font-family: 'Noto Sans Devanagari', sans-serif; }
+    body.lang-hi h1, body.lang-hi h2, body.lang-hi h3 { font-family: 'Noto Sans Devanagari', sans-serif; letter-spacing: 0 !important; line-height: 1.38 !important; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1220px, 92%); margin: 0 auto; }
+
+    /* Top Gold Scroll Progress */
+    #scrollProg { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: linear-gradient(90deg, var(--gold), var(--blue)); z-index: 999; }
+
+    /* Top Bar & Header */
+    .topbar { background: var(--navy); color: #fff; font-size: 0.78rem; padding: 8px 0; border-bottom: 2px solid var(--gold); }
+    .topbar-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .topbar strong { color: #F5D77A; }
+    header { position: sticky; top: 0; z-index: 90; background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); box-shadow: 0 4px 18px rgba(11,31,58,0.06); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 0; }
+    .brand { display: flex; align-items: center; gap: 11px; }
+    .brand img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); background: #000; }
+    .brand-name { font-size: 1rem; font-weight: 800; color: var(--navy); line-height: 1.1; }
+    .brand-sub { font-size: 0.7rem; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+    .nav-links { display: flex; gap: 18px; font-size: 0.87rem; font-weight: 600; color: var(--navy-2); }
+    .nav-links a:hover { color: var(--blue); }
+    .nav-right { display: flex; align-items: center; gap: 8px; }
+
+    .btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 18px; border-radius: 8px; font-size: 0.86rem; font-weight: 700; border: 1px solid transparent; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; white-space: nowrap; }
+    .btn::after { content: ''; position: absolute; top: 0; left: -120%; width: 60%; height: 100%; background: linear-gradient(120deg, transparent, rgba(255,255,255,0.35), transparent); transition: left 0.55s; }
+    .btn:hover::after { left: 140%; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-outline { border-color: var(--navy); color: var(--navy); background: #fff; }
+    .btn-lang { padding: 8px 12px; font-size: 0.78rem; font-weight: 700; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--navy); cursor: pointer; }
+
+    /* Hero + Scroll Zoom */
+    .hero { background: linear-gradient(135deg, #F8FAFC 0%, #EAF0F9 100%); padding: 54px 0 60px; border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+    .eyebrow { display: inline-block; background: var(--gold-soft); color: #856404; border: 1px solid rgba(197,155,39,0.45); padding: 4px 11px; border-radius: 6px; font-size: 0.73rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(2rem, 3.8vw, 3.1rem); font-weight: 800; margin-bottom: 14px; }
+    .hero h1 span { color: var(--blue); }
+    .hero p { font-size: 1.02rem; color: var(--muted); max-width: 550px; margin-bottom: 22px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .kpi { background: #fff; border: 1px solid var(--border); border-top: 3px solid var(--navy); border-radius: 10px; padding: 12px; }
+    .kpi strong { display: block; font-size: 1.2rem; color: var(--navy); font-weight: 800; }
+    .kpi span { font-size: 0.74rem; color: var(--muted); }
+    .hero-media { border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 22px 48px rgba(11,31,58,0.16); background: var(--navy); }
+    .hero-frame { aspect-ratio: 16 / 10; overflow: hidden; }
+    .hero-frame video, .hero-frame img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.15s linear; will-change: transform; }
+    .hero-cap { padding: 12px 16px; display: flex; justify-content: space-between; font-size: 0.82rem; color: #fff; background: var(--navy); }
+    .hero-cap strong { color: #F5D77A; }
+
+    /* Trust Strip Marquee */
+    .trust-strip { background: var(--navy); color: #fff; padding: 12px 0; overflow: hidden; border-bottom: 2px solid var(--gold); }
+    .marquee { display: flex; gap: 40px; width: max-content; animation: scrollX 26s linear infinite; font-size: 0.82rem; font-weight: 600; color: #F5D77A; }
+    @keyframes scrollX { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    section { padding: 66px 0; }
+    .bg-soft { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .bg-navy { background: var(--navy); color: #fff; }
+    .bg-navy h2, .bg-navy h3 { color: #fff; }
+    .sec-head { max-width: 720px; margin-bottom: 34px; }
+    .sec-head h2 { font-size: clamp(1.65rem, 2.8vw, 2.3rem); font-weight: 800; margin-bottom: 8px; }
+    .sec-head p { color: var(--muted); }
+    .bg-navy .sec-head p { color: rgba(255,255,255,0.78); }
+
+    /* Scroll Reveal */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.65s cubic-bezier(0.22,1,0.36,1), transform 0.65s cubic-bezier(0.22,1,0.36,1); }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 22px rgba(11,31,58,0.05); transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 18px 34px rgba(11,31,58,0.12); border-color: var(--gold); }
+    .card-img { position: relative; aspect-ratio: 16 / 10; background: var(--navy); overflow: hidden; cursor: zoom-in; }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+    .card-img:hover img { transform: scale(1.06); }
+    .zoom-hint { position: absolute; right: 10px; bottom: 10px; background: rgba(11,31,58,0.82); color: #fff; font-size: 0.68rem; font-weight: 700; padding: 3px 8px; border-radius: 5px; }
+    .card-body { padding: 17px; }
+    .tag { display: inline-block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: var(--blue); background: var(--blue-soft); padding: 3px 8px; border-radius: 4px; margin-bottom: 7px; }
+    .card-body h3 { font-size: 1.05rem; margin-bottom: 5px; }
+    .card-body p { font-size: 0.87rem; color: var(--muted); }
+
+    /* Interactive Recommender */
+    .rec-box { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--gold); border-radius: 16px; padding: 26px; box-shadow: 0 14px 36px rgba(11,31,58,0.08); }
+    .rec-result { background: var(--navy); color: #fff; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .rec-result h3 { color: #F5D77A; font-size: 1.3rem; }
+    .rec-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .rec-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); border-radius: 9px; padding: 10px 12px; }
+    .rec-item small { display: block; font-size: 0.68rem; color: #F5D77A; text-transform: uppercase; }
+    .rec-item strong { font-size: 0.92rem; }
+
+    /* Scroll-Linked 4-Step Timeline */
+    .timeline-wrap { position: relative; padding-top: 16px; }
+    .t-line-bg { height: 5px; background: rgba(255,255,255,0.15); border-radius: 99px; overflow: hidden; margin-bottom: 24px; }
+    .t-line-fill { height: 100%; width: 25%; background: linear-gradient(90deg, var(--gold), #60A5FA); transition: width 0.35s ease; }
+    .step-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 20px; transition: 0.3s; }
+    .step-card.active { border-color: var(--gold); background: rgba(197,155,39,0.14); transform: translateY(-4px); }
+    .step-num { display: inline-block; font-size: 0.72rem; font-weight: 800; color: var(--navy); background: #F5D77A; padding: 2px 9px; border-radius: 99px; margin-bottom: 10px; }
+    .step-card p { font-size: 0.87rem; color: rgba(255,255,255,0.8); margin-top: 5px; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 8px 24px rgba(11,31,58,0.05); }
+    table { width: 100%; border-collapse: collapse; min-width: 650px; font-size: 0.89rem; }
+    th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--navy); color: #fff; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    tbody tr:last-child td { border-bottom: none; }
+
+    label { display: block; font-size: 0.78rem; font-weight: 700; color: var(--navy); margin-bottom: 5px; }
+    select, input[type="text"] { width: 100%; padding: 11px 13px; border: 1px solid #CBD5E1; border-radius: 8px; font-family: inherit; font-size: 0.92rem; background: #F8FAFC; color: var(--text); }
+    .form-panel { background: #fff; border-radius: 16px; padding: 26px; color: var(--text); box-shadow: 0 20px 44px rgba(0,0,0,0.22); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 13px; }
+    .check-row { display: flex; align-items: center; gap: 9px; padding: 11px 12px; background: var(--gold-soft); border: 1px solid rgba(197,155,39,0.45); border-radius: 8px; margin-bottom: 15px; font-size: 0.84rem; font-weight: 600; color: var(--navy); }
+    .check-row input { width: auto; }
+    .note-box { margin-top: 16px; padding: 13px 15px; border-radius: 10px; background: rgba(197,155,39,0.14); border-left: 4px solid var(--gold); color: #FEF3C7; font-size: 0.87rem; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 11px; max-width: 900px; }
+    details { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 15px 18px; }
+    summary { font-weight: 700; color: var(--navy); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    summary::after { content: '+'; color: var(--blue); font-size: 1.25rem; }
+    details[open] summary::after { content: '−'; }
+    details p { margin-top: 9px; font-size: 0.9rem; color: var(--muted); }
+
+    /* Lightbox */
+    .lightbox { display: none; position: fixed; inset: 0; z-index: 998; background: rgba(5,12,24,0.92); align-items: center; justify-content: center; padding: 20px; flex-direction: column; gap: 12px; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: min(980px, 94vw); max-height: 78vh; border-radius: 12px; border: 2px solid var(--gold); }
+    .lightbox p { color: #F5D77A; font-weight: 600; font-size: 0.95rem; text-align: center; }
+    .lb-close { position: absolute; top: 18px; right: 24px; font-size: 2rem; color: #fff; background: none; border: none; cursor: pointer; }
+
+    /* Floating Desktop + Mobile Actions */
+    .float-actions { position: fixed; right: 20px; bottom: 24px; z-index: 95; display: flex; flex-direction: column; gap: 10px; }
+    .fab { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 0.87rem; color: #fff; box-shadow: 0 10px 26px rgba(0,0,0,0.28); transition: 0.2s; }
+    .fab:hover { transform: translateY(-3px); }
+    .fab-wa { background: #16A34A; animation: waPulse 2.4s infinite; }
+    .fab-call { background: var(--navy); border: 1.5px solid var(--gold); }
+    @keyframes waPulse { 0% { box-shadow: 0 0 0 0 rgba(22,163,74,0.55); } 70% { box-shadow: 0 0 0 14px rgba(22,163,74,0); } 100% { box-shadow: 0 0 0 0 rgba(22,163,74,0); } }
+
+    .mob-bar { display: none; position: fixed; left: 10px; right: 10px; bottom: 10px; z-index: 99; background: var(--navy); border: 1px solid var(--gold); border-radius: 12px; padding: 8px; gap: 8px; box-shadow: 0 10px 28px rgba(0,0,0,0.35); }
+    .mob-bar a { flex: 1; text-align: center; padding: 10px; border-radius: 8px; font-weight: 700; font-size: 0.85rem; }
+
+    footer { background: #071426; color: rgba(255,255,255,0.75); padding: 34px 0 92px; border-top: 3px solid var(--gold); font-size: 0.84rem; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; align-items: center; }
+
+    @media (max-width: 960px) {
+      .nav-links, .float-actions { display: none; }
+      .hero-grid, .grid-2, .grid-3, .grid-4, .form-row, .rec-specs { grid-template-columns: 1fr; }
+      .mob-bar { display: flex; }
+      footer { padding-bottom: 100px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProg"></div>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div data-en="Govt. of UP Approved • Weight &amp; Measurement Lic. No. <strong>UP/181527119RD002</strong>" data-hi="उ.प्र. सरकार अनुमोदित • बाट-माप लाइसेंस सं. <strong>UP/181527119RD002</strong>">Govt. of UP Approved • Weight &amp; Measurement Lic. No. <strong>UP/181527119RD002</strong></div>
+      <div>Budaun, UP &nbsp;|&nbsp; <a href="tel:+919690352523"><strong>+91 96903 52523</strong></a></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <img src="images/logo.jpg.jpeg" alt="Pashupati Enterprises Logo" />
+        <div>
+          <div class="brand-name" data-en="PASHUPATI ENTERPRISES" data-hi="पशुपति इण्टरप्राइजेज">PASHUPATI ENTERPRISES</div>
+          <div class="brand-sub" data-en="Weighbridges &amp; Load Cells • Budaun" data-hi="धर्मकांटा व लोड सेल निर्माता">Weighbridges &amp; Load Cells • Budaun</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#recommender" data-en="Kaanta Finder" data-hi="कांटा चुनें">Kaanta Finder</a>
+        <a href="#working" data-en="How It Works" data-hi="कैसे काम करता है">How It Works</a>
+        <a href="#projects" data-en="Real Sites" data-hi="असली साइट्स">Real Sites</a>
+        <a href="#guide" data-en="Buyer Guide" data-hi="तुलना गाइड">Buyer Guide</a>
+        <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button class="btn-lang" id="langBtn" type="button">हिन्दी</button>
+        <a href="#contact" class="btn btn-gold" data-en="Consult Us" data-hi="संपर्क करें">Consult Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" data-en="Direct Manufacturer • Industrial Grade" data-hi="स्वयं निर्माता • औद्योगिक गुणवत्ता">Direct Manufacturer • Industrial Grade</span>
+        <h1 data-en="Built for Accuracy. Engineered for <span>Heavy Business.</span>" data-hi="सटीक तोल और मजबूत निर्माण — <span>बड़े उद्योगों की पहली पसंद।</span>">Built for Accuracy. Engineered for <span>Heavy Business.</span></h1>
+        <p data-en="30 Ton to 200 Ton Electronic Weighbridges (Pitless, Pit-Type, RCC &amp; Semi-RCC) with our self-manufactured Model QSD 30T Digital Load Cells, 4-Camera PoE CCTV &amp; 4G Auto-SMS." data-hi="30 टन से 200 टन इलेक्ट्रॉनिक धर्मकांटा (पिटलेस, पिट-टाइप, RCC व सेमी-RCC), हमारे अपने Model QSD 30T डिजिटल लोड सेल, 4-कैमरा PoE CCTV व 4G ऑटो-SMS के साथ।">30 Ton to 200 Ton Electronic Weighbridges (Pitless, Pit-Type, RCC &amp; Semi-RCC) with our self-manufactured Model QSD 30T Digital Load Cells, 4-Camera PoE CCTV &amp; 4G Auto-SMS.</p>
+        <div class="hero-actions">
+          <a href="#recommender" class="btn btn-primary" data-en="Find Right Weighbridge →" data-hi="सही धर्मकांटा चुनें →">Find Right Weighbridge →</a>
+          <a href="#projects" class="btn btn-outline" data-en="View Real Installations" data-hi="असली साइट्स देखें">View Real Installations</a>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi"><strong>30–200T</strong><span data-en="Weighbridge Range" data-hi="क्षमता रेंज">Weighbridge Range</span></div>
+          <div class="kpi"><strong>QSD 30T</strong><span data-en="Own Digital Load Cell" data-hi="स्वयं निर्मित लोड सेल">Own Digital Load Cell</span></div>
+          <div class="kpi"><strong>17+ Hubs</strong><span data-en="Uttar Pradesh Service" data-hi="उ.प्र. सेवा क्षेत्र">Uttar Pradesh Service</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-frame">
+          <video id="heroZoomMedia" autoplay muted loop playsinline poster="images/tata-weighbridge.jpg.jpeg">
+            <source src="videos/weighbridge-cinema.mp4.mp4" type="video/mp4" />
+            <img src="images/tata-weighbridge.jpg.jpeg" alt="Pashupati Enterprises Weighbridge" />
+          </video>
+        </div>
+        <div class="hero-cap">
+          <span data-en="Live Site • Heavy Commercial Trucks" data-hi="असली साइट • भारी कमर्शियल ट्रक">Live Site • Heavy Commercial Trucks</span>
+          <strong>30T – 200T</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Corporate Trust Strip -->
+  <div class="trust-strip">
+    <div class="marquee">
+      <span>★ Govt. of UP Approved (UP/181527119RD002)</span>
+      <span>★ Self-Manufactured Model QSD 30T Digital Load Cell</span>
+      <span>★ Pitless • Pit-Type • RCC • Semi-RCC</span>
+      <span>★ 4-Camera PoE IP CCTV Anti-Fraud</span>
+      <span>★ 4G/3G/2G Auto-SMS Alert</span>
+      <span>★ Govt. of UP Approved (UP/181527119RD002)</span>
+      <span>★ Self-Manufactured Model QSD 30T Digital Load Cell</span>
+      <span>★ Pitless • Pit-Type • RCC • Semi-RCC</span>
+      <span>★ 4-Camera PoE IP CCTV Anti-Fraud</span>
+      <span>★ 4G/3G/2G Auto-SMS Alert</span>
+    </div>
+  </div>
+
+  <!-- Interactive Weighbridge Recommender -->
+  <section id="recommender" class="bg-soft">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Smart B2B Selector" data-hi="व्यापारियों के लिए स्मार्ट टूल">Smart B2B Selector</span>
+        <h2 data-en="Which Weighbridge Suits Your Business?" data-hi="आपके काम के लिए कौन-सा धर्मकांटा सही रहेगा?">Which Weighbridge Suits Your Business?</h2>
+        <p data-en="Select your industry and vehicle class to get an instant technical recommendation before you call." data-hi="अपना उद्योग और वाहन प्रकार चुनें और तुरंत सही टेक्निकल सुझाव पाएं।">Select your industry and vehicle class to get an instant technical recommendation before you call.</p>
+      </div>
+      <div class="rec-box grid-2 reveal">
+        <div style="display:grid;gap:14px;">
+          <div>
+            <label for="recBiz" data-en="Your Business Type" data-hi="आपका व्यवसाय">Your Business Type</label>
+            <select id="recBiz">
+              <option value="rice">Rice Mill / Flour Mill / Grain Mandi</option>
+              <option value="brick">Brick Kiln / Sand &amp; Building Material</option>
+              <option value="highway">Public Highway Dharamkanta</option>
+              <option value="cold">Cold Storage / Warehouse</option>
+              <option value="sugar">Sugar Mill / Chemical / Heavy Plant</option>
+            </select>
+          </div>
+          <div>
+            <label for="recTruck" data-en="Heaviest Regular Vehicle" data-hi="सबसे भारी नियमित वाहन">Heaviest Regular Vehicle</label>
+            <select id="recTruck">
+              <option value="10w">6-Wheeler to 10-Wheeler Truck</option>
+              <option value="12w" selected>12-Wheeler to 14-Wheeler Truck</option>
+              <option value="trailer">16–22 Wheeler Trailer / Multi-Axle</option>
+            </select>
+          </div>
+          <p style="font-size:0.84rem;color:var(--muted);" data-en="Recommendation updates automatically based on standard Western UP industrial installations." data-hi="यह सुझाव पश्चिमी उ.प्र. के मानक औद्योगिक इंस्टॉलेशन पर आधारित है।">Recommendation updates automatically based on standard Western UP industrial installations.</p>
+        </div>
+        <div class="rec-result">
+          <h3 id="recTitle">Recommended: 60 Ton Semi-RCC</h3>
+          <div class="rec-specs">
+            <div class="rec-item"><small>Capacity</small><strong id="recCap">60 Ton</strong></div>
+            <div class="rec-item"><small>Platform Size</small><strong id="recSize">12m × 3m</strong></div>
+            <div class="rec-item"><small>Foundation</small><strong id="recType">Semi-RCC / Pit-Type</strong></div>
+            <div class="rec-item"><small>Terminal</small><strong id="recTerm">AIT 7&quot; Touch + 4-Cam</strong></div>
+          </div>
+          <a id="recWa" href="#" target="_blank" class="btn btn-gold" data-en="Discuss This Setup on WhatsApp →" data-hi="इस सेटअप पर WhatsApp करें →">Discuss This Setup on WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-Linked 4-Step Working Timeline -->
+  <section id="working" class="bg-navy">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" style="background:rgba(197,155,39,0.2);color:#F5D77A;border-color:rgba(197,155,39,0.45);" data-en="Scroll-Animated Process" data-hi="स्क्रॉल-एनिमेटेड प्रक्रिया">Scroll-Animated Process</span>
+        <h2 data-en="How Every Weighment Stays Tamper-Proof" data-hi="हर तोल 100% सटीक और सुरक्षित कैसे रहता है">How Every Weighment Stays Tamper-Proof</h2>
+        <p data-en="Scroll down to follow a loaded truck from platform entry to instant 4G SMS alert on the owner's phone." data-hi="नीचे स्क्रॉल करके देखें — ट्रक चढ़ने से लेकर मालिक के फोन पर ऑटो-SMS आने तक की पूरी प्रक्रिया।">Scroll down to follow a loaded truck from platform entry to instant 4G SMS alert on the owner's phone.</p>
+      </div>
+      <div class="timeline-wrap">
+        <div class="t-line-bg"><div class="t-line-fill" id="tLineFill"></div></div>
+        <div class="grid-4">
+          <div class="step-card active" data-step="1">
+            <span class="step-num">STEP 01</span>
+            <h3>Truck Entry</h3>
+            <p>Vehicle aligns safely onto anti-skid heavy structural steel or RCC deck between full-length side guide rails.</p>
+          </div>
+          <div class="step-card" data-step="2">
+            <span class="step-num">STEP 02</span>
+            <h3>Model QSD 30T Cells</h3>
+            <p>In-house IP68 double-ended shear beam load cells measure axle load cleanly without corner error.</p>
+          </div>
+          <div class="step-card" data-step="3">
+            <span class="step-num">STEP 03</span>
+            <h3>JB-4/8 + 4-Cam CCTV</h3>
+            <p>Surge-protected junction box &amp; AIT 7&quot; terminal record weight while 4 PoE cameras snap front, rear &amp; top views.</p>
+          </div>
+          <div class="step-card" data-step="4">
+            <span class="step-num">STEP 04</span>
+            <h3>Instant 4G Auto-SMS</h3>
+            <p>Owner receives gross, tare, net weight &amp; truck number immediately on mobile — stopping slip fraud.</p>
+          </div>
+        </div>
+      </div>
+      <div class="note-box" data-en="<strong>Cabling Choice:</strong> Heavy-duty shielded cable comes standard. <strong>Anti-Rat SS Steel Armored Cable</strong> is available strictly as an <strong>optional upgrade</strong>." data-hi="<strong>केबल विकल्प:</strong> स्टैंडर्ड हेवी-ड्यूटी शील्डेड केबल शामिल है। <strong>एंटी-रैट SS स्टील आर्मर्ड केबल</strong> केवल <strong>वैकल्पिक (Optional) अपग्रेड</strong> है।"><strong>Cabling Choice:</strong> Heavy-duty shielded cable comes standard. <strong>Anti-Rat SS Steel Armored Cable</strong> is available strictly as an <strong>optional upgrade</strong>.</div>
+    </div>
+  </section>
+
+  <!-- Real Site Installations with Click-to-Zoom Lightbox -->
+  <section id="projects">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Verified Field Proof" data-hi="असली साइट प्रमाण">Verified Field Proof</span>
+        <h2 data-en="Real Installations &amp; Hardware (Click Any Photo to Zoom)" data-hi="असली प्रोजेक्ट्स और हार्डवेयर (ज़ूम करने के लिए क्लिक करें)">Real Installations &amp; Hardware (Click Any Photo to Zoom)</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="card-img" data-cap="Heavy Commercial Truck on Pitless Steel Weighbridge"><img src="images/tata-weighbridge.jpg.jpeg" alt="Heavy commercial truck weighing" /><span class="zoom-hint">🔍 Zoom</span></div>
+          <div class="card-body"><span class="tag">Pitless Series</span><h3>Heavy Commercial Truck Deck</h3><p>Anti-skid steel platform tested for continuous loaded Indian trucks.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-img" data-cap="Side-Guard Pitless Weighbridge Site"><img src="images/pitless-site.jpg.jpeg" alt="Safety rail pitless weighbridge site" /><span class="zoom-hint">🔍 Zoom</span></div>
+          <div class="card-body"><span class="tag">Safety Rails</span><h3>Side-Guard Pitless Installation</h3><p>Full-length steel guide rails for safe night &amp; rain alignment.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-img" data-cap="Semi-RCC Rebar + Structural Steel Deck"><img src="images/semi-rcc.jpg.jpeg" alt="Semi RCC weighbridge construction" /><span class="zoom-hint">🔍 Zoom</span></div>
+          <div class="card-body"><span class="tag">Semi-RCC</span><h3>Semi-RCC Steel + Rebar Deck</h3><p>High-tensile reinforcement framed inside steel I-beams for long life.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-img" data-cap="Multi-Angle Highway Weighbridge Installations"><img src="images/pitless.jpg.jpeg" alt="Multi-angle weighbridge site view" /><span class="zoom-hint">🔍 Zoom</span></div>
+          <div class="card-body"><span class="tag">Turnkey Proof</span><h3>Completed Highway Installations</h3><p>Fabrication, load cell alignment, calibration &amp; handover across UP.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-img" data-cap="AIT 7-inch Touchscreen Weighing Terminal (Made in India)"><img src="images/terminal-ait7.jpg.jpeg" alt="AIT 7 inch touch weighing terminal" /><span class="zoom-hint">🔍 Zoom</span></div>
+          <div class="card-body"><span class="tag">AIT 7&quot; Touch</span><h3>AIT 7&quot; Touchscreen Terminal</h3><p>Made-in-India digital terminal with reports, tare &amp; GSM support.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-img" data-cap="SIT Dual-Display LED + LCD Indicator"><img src="images/terminal-sit.jpg.jpeg" alt="SIT Dual Display terminal" /><span class="zoom-hint">🔍 Zoom</span></div>
+          <div class="card-body"><span class="tag">SIT Series</span><h3>SIT Dual-Display Indicator</h3><p>Bright green LED weight readout + crisp LCD date/time status.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buyer Knowledge Comparison Table + Direct Manufacturer Advantage -->
+  <section id="guide" class="bg-soft">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Technical Comparison" data-hi="तकनीकी तुलना">Technical Comparison</span>
+        <h2 data-en="Foundation Guide &amp; Direct Manufacturer Advantage" data-hi="फाउंडेशन तुलना और सीधे निर्माता के फायदे">Foundation Guide &amp; Direct Manufacturer Advantage</h2>
+      </div>
+      <div class="table-wrap reveal" style="margin-bottom:28px;">
+        <table>
+          <thead><tr><th>Weighbridge Type</th><th>Space &amp; Approach</th><th>Waterlogging Safety</th><th>Maintenance</th><th>Best Suited For</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Pitless Steel</strong></td><td>Elevated with ramps</td><td>Highest (Above ground)</td><td>Very Easy</td><td>Open yards, highway kanta, wet zones</td></tr>
+            <tr><td><strong>Pit-Type</strong></td><td>Flush with ground</td><td>Drainage pit needed</td><td>Periodic cleaning</td><td>Compact mills, sugar &amp; rice plants</td></tr>
+            <tr><td><strong>Semi-RCC Hybrid</strong></td><td>Steel frame + slab</td><td>High rust resistance</td><td>Low upkeep</td><td>Grain, fertilizer, heavy daily traffic</td></tr>
+            <tr><td><strong>Full RCC</strong></td><td>Reinforced concrete</td><td>Best rust/chemical life</td><td>Minimal painting</td><td>80T–200T heavy long-life assets</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Comparison Point</th><th>Pashupati Enterprises (Direct Manufacturer)</th><th>Local Trader / Reseller</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Load Cell Technology</strong></td><td>Self-manufactured <strong>Model QSD 30T IP68</strong></td><td>Third-party unbranded sourcing</td></tr>
+            <tr><td><strong>Spare Parts &amp; Support</strong></td><td>Direct technical team across 17+ UP hubs</td><td>Delayed third-party dependency</td></tr>
+            <tr><td><strong>Govt. Compliance</strong></td><td>Govt. of UP Lic. No. <strong>UP/181527119RD002</strong></td><td>Limited stamping responsibility</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Buyer FAQ" data-hi="ज़रूरी सवाल">Buyer FAQ</span>
+        <h2 data-en="Questions Factory Owners Ask First" data-hi="व्यापारियों के सबसे आम सवाल">Questions Factory Owners Ask First</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details open><summary>Pitless Steel aur Semi-RCC mein kaunsa best hai?</summary><p>Tez installation aur jalbharav se safety ke liye Pitless Steel best hai. Fertilizer, chemical, ya geelay anaaj wali sites par Semi-RCC / Full RCC zyada lambi umr deta hai.</p></details>
+        <details><summary>Is Anti-Rat SS Steel Armored Cable mandatory?</summary><p>No — heavy-duty shielded cable comes standard. Anti-Rat SS Steel Armored Cable is strictly an optional upgrade for high-rodent or grain-mill areas.</p></details>
+        <details><summary>Platform &amp; Lab Scales range kitni hai?</summary><p>1 mg lab precision balance se lekar 5 Ton heavy industrial platform scales tak complete range available hai.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="bg-navy">
+    <div class="container grid-2" style="align-items:start;">
+      <div>
+        <span class="eyebrow" style="background:rgba(197,155,39,0.2);color:#F5D77A;border-color:rgba(197,155,39,0.45);" data-en="Direct Contact" data-hi="सीधा संपर्क">Direct Contact</span>
+        <h2 style="font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:12px;" data-en="Request Technical Consultation" data-hi="तकनीकी सलाह व जानकारी लें">Request Technical Consultation</h2>
+        <p style="color:rgba(255,255,255,0.8);margin-bottom:16px;">Share your requirement and connect directly with our Budaun engineering team on WhatsApp or phone.</p>
+        <p style="font-size:1.15rem;font-weight:800;color:#F5D77A;">📞 <a href="tel:+919690352523">+91 96903 52523</a> &nbsp;|&nbsp; Budaun, UP (243601)</p>
+      </div>
+      <form class="form-panel" id="waForm">
+        <h3 style="margin-bottom:14px;">WhatsApp Requirement Builder</h3>
+        <div class="form-row">
+          <div><label for="cap">Capacity</label><select id="cap"><option>40 Ton</option><option selected>60 Ton</option><option>80 Ton</option><option>100 Ton</option><option>120–200 Ton</option><option>Platform / Lab Scale</option></select></div>
+          <div><label for="type">Type</label><select id="type"><option selected>Pitless Steel</option><option>Pit-Type</option><option>Semi-RCC Hybrid</option><option>Full RCC</option><option>Model QSD Load Cell</option></select></div>
+        </div>
+        <div class="form-row">
+          <div><label for="city">City / District</label><input type="text" id="city" placeholder="e.g. Budaun, Bareilly" required /></div>
+          <div><label for="biz">Business</label><input type="text" id="biz" placeholder="e.g. Rice Mill" /></div>
+        </div>
+        <label class="check-row"><input type="checkbox" id="ssOpt" /> <span>Optional Upgrade: Anti-Rat SS Steel Armored Cable</span></label>
+        <button type="submit" class="btn btn-gold" style="width:100%;padding:13px;">Send Inquiry on WhatsApp →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong style="color:#fff;">Pashupati Enterprises (पशुपति इण्टरप्राइजेज)</strong><br />Budaun, UP — 243601 | <a href="tel:+919690352523" style="color:#F5D77A;">+91 96903 52523</a> | Lic. No. <span style="color:#F5D77A;font-weight:700;">UP/181527119RD002</span></div>
+      <div>© 2027 Pashupati Enterprises</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <img id="lbImg" src="" alt="Full screen preview" />
+    <p id="lbCap"></p>
+  </div>
+
+  <!-- Floating Desktop + Mobile Buttons -->
+  <div class="float-actions">
+    <a class="fab fab-wa" href="https://wa.me/919690352523?text=Namaste%20Pashupati%20Enterprises%2C%20I%20want%20technical%20details." target="_blank">💬 WhatsApp Now</a>
+    <a class="fab fab-call" href="tel:+919690352523">📞 +91 96903 52523</a>
+  </div>
+  <div class="mob-bar">
+    <a href="tel:+919690352523" style="background:#fff;color:#0B1F3A;">📞 Call</a>
+    <a href="https://wa.me/919690352523?text=Namaste%20Pashupati%20Enterprises%2C%20I%20want%20technical%20details." style="background:#16A34A;color:#fff;">WhatsApp</a>
+  </div>
+
+  <script>
+    // Language toggle
+    let lang = 'en';
+    document.getElementById('langBtn').addEventListener('click', () => {
+      lang = lang === 'en' ? 'hi' : 'en';
+      document.body.classList.toggle('lang-hi', lang === 'hi');
+      document.getElementById('langBtn').textContent = lang === 'en' ? 'हिन्दी' : 'EN';
+      document.querySelectorAll('[data-en][data-hi]').forEach(el => el.innerHTML = el.getAttribute('data-' + lang));
+    });
+
+    // Top scroll progress + subtle hero scroll zoom + timeline animation
+    const heroMedia = document.getElementById('heroZoomMedia');
+    const workingSec = document.getElementById('working');
+    const tFill = document.getElementById('tLineFill');
+    const stepCards = document.querySelectorAll('.step-card');
+    window.addEventListener('scroll', () => {
+      const sc = window.scrollY;
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('scrollProg').style.width = (h > 0 ? (sc / h) * 100 : 0) + '%';
+      if (heroMedia && sc < 900) heroMedia.style.transform = `scale(${1 + sc * 0.00018})`;
+      if (workingSec) {
+        const rect = workingSec.getBoundingClientRect();
+        const prog = Math.min(1, Math.max(0, (window.innerHeight * 0.72 - rect.top) / (rect.height * 0.9)));
+        const idx = Math.min(4, Math.max(1, Math.ceil(prog * 4)));
+        tFill.style.width = (idx * 25) + '%';
+        stepCards.forEach((c, i) => c.classList.toggle('active', i < idx));
+      }
+    }, { passive: true });
+
+    // Scroll reveal
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Smart Kaanta Recommender
+    const recBiz = document.getElementById('recBiz');
+    const recTruck = document.getElementById('recTruck');
+    function updateRec() {
+      const b = recBiz.value, t = recTruck.value;
+      const cap = t === '10w' ? '40 Ton' : t === '12w' ? '60 Ton' : (b === 'sugar' ? '120–200 Ton' : '80–100 Ton');
+      const size = t === '10w' ? '9m × 3m' : t === '12w' ? '12m × 3m' : '18m × 3m';
+      const type = b === 'highway' ? 'Pitless Steel' : b === 'sugar' ? 'Full RCC Concrete' : b === 'rice' ? 'Semi-RCC / Pit-Type' : 'Pitless / Semi-RCC';
+      const term = (b === 'highway' || b === 'sugar' || t === 'trailer') ? 'AIT 7" Touch + 4-Cam + 4G SMS' : 'SIT Dual Display + Optional CCTV';
+      document.getElementById('recTitle').textContent = `Recommended: ${cap} ${type}`;
+      document.getElementById('recCap').textContent = cap;
+      document.getElementById('recSize').textContent = size;
+      document.getElementById('recType').textContent = type;
+      document.getElementById('recTerm').textContent = term;
+      const txt = `Namaste Pashupati Enterprises, I used the Kaanta Finder:\n• Capacity: ${cap}\n• Platform: ${size}\n• Type: ${type}\n• Setup: ${term}`;
+      document.getElementById('recWa').href = 'https://wa.me/919690352523?text=' + encodeURIComponent(txt);
+    }
+    recBiz.addEventListener('change', updateRec);
+    recTruck.addEventListener('change', updateRec);
+    updateRec();
+
+    // Lightbox zoom
+    const lb = document.getElementById('lightbox');
+    document.querySelectorAll('.card-img').forEach(box => {
+      box.addEventListener('click', () => {
+        document.getElementById('lbImg').src = box.querySelector('img').src;
+        document.getElementById('lbCap').textContent = box.getAttribute('data-cap') || '';
+        lb.classList.add('open');
+      });
+    });
+    document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+
+    // WhatsApp Form
+    document.getElementById('waForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const ss = document.getElementById('ssOpt').checked ? 'Yes (Optional Anti-Rat SS Steel Cable)' : 'Standard Shielded Cable';
+      const msg = `Namaste Pashupati Enterprises,\n• Capacity: ${cap.value}\n• Type: ${type.value}\n• City: ${city.value}\n• Business: ${biz.value || 'Not specified'}\n• Cable: ${ss}`;
+      window.open('https://wa.me/919690352523?text=' + encodeURIComponent(msg), '_blank');
+    });
+  </script>
+</body>
+</html>
